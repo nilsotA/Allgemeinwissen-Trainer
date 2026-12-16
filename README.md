@@ -4,7 +4,7 @@ Ein Allgemeinwissen-Trainer als Web-App fürs iPhone. Statisch, offline-fähig, 
 alles läuft im Browser, der Lernfortschritt bleibt auf dem Gerät. Wer mehrere Geräte nutzt,
 kann ihn über ein privates Gist im eigenen GitHub-Konto abgleichen (siehe *Geräte abgleichen*).
 
-**4.872 Karten** in neun Themen, aufgebaut in drei Stufen: Basis (Schulwissen Klasse 5–8),
+**4.932 Karten** in neun Themen, aufgebaut in drei Stufen: Basis (Schulwissen Klasse 5–8),
 Solide (gute Allgemeinbildung), Profi (das, was Quizduelle entscheidet).
 Schwerpunkte liegen auf **Sport** (787 Karten: Trainingslehre, Anatomie, Bewegungslehre,
 Sportmedizin, Sportdidaktik, Sportpsychologie, Sprint, Fußball, Krafttraining) und **Mathematik** (471 Karten: Grundlagen,
@@ -39,7 +39,7 @@ Unter Sprache & Literatur stehen drei Teilgebiete für das Handwerkszeug: **Gram
 Fälle, sechs Zeitformen, Modus und Passiv, Steigerung, Satzarten, Laute und Stilmittel) und
 **Englisch** (72 Karten – unregelmäßige Verben, Simple Past oder Present Perfect, since und for,
 if-Sätze, some/any und much/many, False Friends wie „become“ und „gift“, britisch gegen
-amerikanisch, Redewendungen, ASAP bis RSVP) und **Gutes Deutsch** (110 Karten fürs eigene
+amerikanisch, Redewendungen, ASAP bis RSVP) und **Gutes Deutsch** (170 Karten fürs eigene
 Schreiben und Sprechen – häufige Rechtschreibfehler wie Entgelt, Rhythmus und Reparatur,
 Komma und Grußformel in der E-Mail, Groß und klein bei „heute Abend“ und „des Weiteren“,
 als/wie, Konjunktiv in der indirekten Rede, „dem Kunden“, „gewinkt“, effektiv/effizient,
@@ -5779,5 +5779,15 @@ lässt es aus.
 
 Die Prüfer haben unter anderem korrigiert: „des Weiteren“ stand in der Lücke am Satzanfang,
 „Ingenieur“ wurde mit dem doppeldeutigen „g in Garage“ erklärt, und ein Erklärtext schrieb
-„Füllaute“. Offen für eine zweite Runde: Standard/Standart, Rückgrat, Mine/Miene,
-Kommas bei Infinitivgruppen, E-Mails an Dozierende mit Titel, Denglisch wie „in 2026“.
+„Füllaute“.
+
+**Zweite Runde, 60 Karten.** Rückgrat, zumindest, Miene/Mine, Reflexion, nummerieren;
+Kommas bei Infinitivgruppen nach dem Regelwerk 2024, das erweiterte Infinitivgruppen
+grundsätzlich mit Komma abtrennt, dazu „und zwar“, „z. B.“-Einschübe und das Datum;
+Hausarbeit (vgl., ebd., f./ff., […], [sic], Zitat im Zitat); E-Mail an Dozierende;
+„in 2028“, „100%ig“, „meines Erachtens“ ohne „nach“, Zwillingsformeln; vor der Klasse:
+Lehrerecho, Wartezeit nach Rowe, klare Arbeitsaufträge, Vier-Seiten-Modell,
+Metakommunikation, fallende Stimme; geschlechtergerechte Formen ohne Sonderzeichen.
+Die Prüfer fanden unter anderem eine richtige Form als Ablenker („meinem Erachten nach“
+ist laut Duden korrekt), „Paarformel“ als falsch akzeptierte Antwort (der Begriff meint die
+Zwillingsformel) und drei Dubletten, die auf das jeweils Neue umgebaut wurden.

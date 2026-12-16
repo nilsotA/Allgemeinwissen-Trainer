@@ -749,7 +749,7 @@ test('die Antwort einer Karte aus einem fremden Teilgebiet gilt nicht als richti
     // Gutes Deutsch: „das gleiche" ist beim Spiegel ja gleich groß, „Einer" ist das eine
     // Gegenbeispiel, „Gar keines" die fehlende Endung von „sheep" – inhaltlich richtig. Abwegig
     // als Eingabe: die Aktie fürs Aktiv und umgekehrt, die Hobbys für Thomas Hobbes
-    'nat-doz9cc|spr-1kt4o2j', 'mat-47qeye|spr-5inmpx', 'spr-1b2pyar|spr-1fsc8jm',
+    'nat-doz9cc|spr-1kt4o2j', 'mat-47qeye|spr-5inmpx', 'spr-1b2pyar|spr-1fsc8jm', 'spr-1b2pyar|spr-qwj2no',
     'spr-3zqmz6|pol-aoncbv', 'pol-aoncbv|spr-3zqmz6', 'all-1a6dsl2|spr-6wv11c',
     // Ebenso abwegig: Hagel für Hagen von Tronje
     'spr-nvq5zl|all-114pxho',
