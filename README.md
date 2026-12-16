@@ -5808,3 +5808,14 @@ Auswahlkarten die eindeutige Mitte (28 %). Die Satzkarten haben deshalb vier ver
 Sätze statt vier Varianten eines Satzes, und 18 Rechtschreibkarten bekamen Ablenker mit
 kombinierten Fehlern („Rythmus / Rhytmus / Rytmus“ – an jeder Fehlerstelle steht es 2:2).
 Danach: 28 von 167 (17 %), unter dem Zufallswert von 25 %.
+
+**Duden-Abgleich.** Sobald duden.de aus der Arbeitsumgebung erreichbar war, haben drei
+Prüfer alle 222 Karten gegen den Online-Duden und das Regelwerk 2024 gehalten – vorher
+ging das nur über Suchausschnitte und Hochschul-Merkblätter. 172 Karten wurden direkt
+nachgeschlagen, 14 geändert, jede mit wörtlichem Duden-Zitat belegt. Der gewichtigste
+Fund: Beim Datum „am Montag, dem 7. Juni, statt“ ist auch das schließende Komma Pflicht
+(D 114) – die Karte hatte es nach älteren Merkblättern als freigestellt geführt. Dazu:
+„gewunken“ ist laut Duden nicht umgangssprachlich, sondern häufige Nebenform; „einzigste“
+und „anders wie“ sind nicht umgangssprachlich, sondern falsch; „Kein Zeichen, dann groß“
+nach der Briefanrede ist in der Schweiz zulässig und deshalb kein Ablenker mehr;
+„zumindestens“ verschmilzt „zumindest“ mit „mindestens“, nicht mit „wenigstens“.
