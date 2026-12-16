@@ -34,12 +34,12 @@ Vitamine und ihre Mangelkrankheiten, Mineralstoffe, Fettsäuren, die DGE-Empfehl
 (höchstens 300 g Fleisch pro Woche, kein Alkohol als unbedenkliche Menge), Etiketten
 (Nutri-Score, Big 7, Verbrauchsdatum, 14 Allergene) und Sporternährung von 90 g Kohlenhydraten
 pro Stunde bis zur Hyponatriämie.
-Unter Sprache & Literatur stehen drei Teilgebiete für das Handwerkszeug: **Grammatik** (62 Karten
+Unter Sprache & Literatur stehen drei Teilgebiete für das Handwerkszeug: **Grammatik** (70 Karten
 – Wortarten mit Fach- und Schulbegriff wie Präposition = Verhältniswort, Satzglieder, die vier
 Fälle, sechs Zeitformen, Modus und Passiv, Steigerung, Satzarten, Laute und Stilmittel) und
-**Englisch** (72 Karten – unregelmäßige Verben, Simple Past oder Present Perfect, since und for,
+**Englisch** (92 Karten – unregelmäßige Verben, Simple Past oder Present Perfect, since und for,
 if-Sätze, some/any und much/many, False Friends wie „become“ und „gift“, britisch gegen
-amerikanisch, Redewendungen, ASAP bis RSVP) und **Gutes Deutsch** (170 Karten fürs eigene
+amerikanisch, Redewendungen, ASAP bis RSVP) und **Gutes Deutsch** (192 Karten fürs eigene
 Schreiben und Sprechen – häufige Rechtschreibfehler wie Entgelt, Rhythmus und Reparatur,
 Komma und Grußformel in der E-Mail, Groß und klein bei „heute Abend“ und „des Weiteren“,
 als/wie, Konjunktiv in der indirekten Rede, „dem Kunden“, „gewinkt“, effektiv/effizient,
