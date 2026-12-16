@@ -1,5 +1,5 @@
 /* Automatisch erzeugt von scripts/make-sw.mjs – nicht von Hand ändern. */
-const VERSION = 'wissenswerk-16dd49a478';
+const VERSION = 'wissenswerk-36eeb23785';
 const ASSETS = [
   "./assets/css/app.css",
   "./assets/js/app.js",

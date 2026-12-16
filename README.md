@@ -4,7 +4,7 @@ Ein Allgemeinwissen-Trainer als Web-App fürs iPhone. Statisch, offline-fähig, 
 alles läuft im Browser, der Lernfortschritt bleibt auf dem Gerät. Wer mehrere Geräte nutzt,
 kann ihn über ein privates Gist im eigenen GitHub-Konto abgleichen (siehe *Geräte abgleichen*).
 
-**4.932 Karten** in neun Themen, aufgebaut in drei Stufen: Basis (Schulwissen Klasse 5–8),
+**4.962 Karten** in neun Themen, aufgebaut in drei Stufen: Basis (Schulwissen Klasse 5–8),
 Solide (gute Allgemeinbildung), Profi (das, was Quizduelle entscheidet).
 Schwerpunkte liegen auf **Sport** (787 Karten: Trainingslehre, Anatomie, Bewegungslehre,
 Sportmedizin, Sportdidaktik, Sportpsychologie, Sprint, Fußball, Krafttraining) und **Mathematik** (471 Karten: Grundlagen,
@@ -39,7 +39,7 @@ Unter Sprache & Literatur stehen drei Teilgebiete für das Handwerkszeug: **Gram
 Fälle, sechs Zeitformen, Modus und Passiv, Steigerung, Satzarten, Laute und Stilmittel) und
 **Englisch** (92 Karten – unregelmäßige Verben, Simple Past oder Present Perfect, since und for,
 if-Sätze, some/any und much/many, False Friends wie „become“ und „gift“, britisch gegen
-amerikanisch, Redewendungen, ASAP bis RSVP) und **Gutes Deutsch** (192 Karten fürs eigene
+amerikanisch, Redewendungen, ASAP bis RSVP) und **Gutes Deutsch** (222 Karten fürs eigene
 Schreiben und Sprechen – häufige Rechtschreibfehler wie Entgelt, Rhythmus und Reparatur,
 Komma und Grußformel in der E-Mail, Groß und klein bei „heute Abend“ und „des Weiteren“,
 als/wie, Konjunktiv in der indirekten Rede, „dem Kunden“, „gewinkt“, effektiv/effizient,
@@ -5791,3 +5791,20 @@ Metakommunikation, fallende Stimme; geschlechtergerechte Formen ohne Sonderzeich
 Die Prüfer fanden unter anderem eine richtige Form als Ablenker („meinem Erachten nach“
 ist laut Duden korrekt), „Paarformel“ als falsch akzeptierte Antwort (der Begriff meint die
 Zwillingsformel) und drei Dubletten, die auf das jeweils Neue umgebaut wurden.
+
+**Dritte Runde und Aufräumen.** 22 Gebrauchskarten, die bisher unter Sprache und Grammatik
+verstreut lagen (das/dass, seit/seid, Standard, ss/ß, Komma vor „und“, „wegen“ mit Genitiv,
+gesendet, hing …), stehen jetzt unter Gutes Deutsch; die Kennung hängt an der Frage, der
+Lernstand bleibt. Dazu 30 Karten im Format „Welcher Satz ist fehlerfrei?“ und „Was muss
+in „…“ korrigiert werden?“ – Fehler im echten Satz zu erkennen ist das, was beim eigenen
+Korrekturlesen gebraucht wird.
+
+Der Gegenprüfer fand dabei einen Konstruktionsfehler, der für alle Auswahlfragen gilt:
+Weicht jeder Ablenker in genau einer Stelle von der Antwort ab, stimmen an jeder Stelle
+drei von vier Optionen mit ihr überein – die richtige Option ist die „Mitte“ und lässt
+sich ohne jedes Wissen finden. Bei „nämlich / nähmlich / nemlich / nämmlich“ etwa. Gemessen
+als Summe der Levenshtein-Abstände zu den anderen Optionen war die Antwort bei 39 von 137
+Auswahlkarten die eindeutige Mitte (28 %). Die Satzkarten haben deshalb vier verschiedene
+Sätze statt vier Varianten eines Satzes, und 18 Rechtschreibkarten bekamen Ablenker mit
+kombinierten Fehlern („Rythmus / Rhytmus / Rytmus“ – an jeder Fehlerstelle steht es 2:2).
+Danach: 28 von 167 (17 %), unter dem Zufallswert von 25 %.

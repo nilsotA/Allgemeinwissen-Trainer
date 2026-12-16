@@ -1,2 +1,2 @@
 /* Automatisch erzeugt von scripts/make-sw.mjs – nicht von Hand ändern. */
-export const FASSUNG = 'wissenswerk-16dd49a478';
+export const FASSUNG = 'wissenswerk-36eeb23785';
