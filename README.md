@@ -5819,3 +5819,22 @@ Fund: Beim Datum „am Montag, dem 7. Juni, statt“ ist auch das schließende K
 und „anders wie“ sind nicht umgangssprachlich, sondern falsch; „Kein Zeichen, dann groß“
 nach der Briefanrede ist in der Schweiz zulässig und deshalb kein Ablenker mehr;
 „zumindestens“ verschmilzt „zumindest“ mit „mindestens“, nicht mit „wenigstens“.
+
+**Duden-Abgleich der übrigen Teilgebiete.** Für „Sprache“ und „Grammatik“ (213 Karten) haben
+drei Prüfer jede Duden-abhängige Aussage nachgeschlagen – 174 Karten, 32 geändert. Vor allem
+Herkunftserklärungen wichen ab: „Alles in Butter“ kommt laut Duden wohl von „in guter
+Butter, nicht in billigem Fett gebraten“, nicht vom Transport zerbrechlicher Ware; „08/15“
+ist eindeutig das Maschinengewehr, dessen Drill zum Inbegriff des Einerleis wurde; „Schwein
+haben“ geht auf das Schwein als Trostpreis für den Letzten zurück; „Alea iacta est“
+übersetzt der Duden mit „Der Würfel ist geworfen“. Dazu fehlende Duden-Varianten in den
+erlaubten Antworten (Doppellaut, Nennwort, Ausdruckswort, Gradation) und zwei Ablenker, die
+laut Duden Synonyme der Antwort sind („Kürzel“ für Akronym, „redselig“ für eloquent).
+
+Alle anderen Gebiete hat eine Rechtschreibprüfung durchlaufen: Jeder sichtbare Text aller
+Karten (Frage, Antwort, Erklärung, Ablenker; ohne Zitate in Anführungszeichen und ohne die
+absichtlich falsch geschriebenen Ablenker der Sprachkarten) ging durch Hunspell mit dem
+deutschen Wörterbuch. Von gut 12.000 unbekannten Wörtern blieben als Tippfehlerkandidat nur
+solche, die genau einmal vorkommen, während ein Wort im Abstand eines Buchstabens mehrfach
+im Bestand steht. Alle 398 Kandidaten waren Eigennamen, Fremdwörter oder Duden-Varianten
+(„Sueskanal“, „aufwendig“). Die Prüfung findet keine Fehler, die selbst echte Wörter sind
+(„das“ statt „dass“) – dafür gibt es keinen Ersatz für Lesen.
