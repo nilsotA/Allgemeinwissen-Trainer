@@ -4,7 +4,7 @@ Ein Allgemeinwissen-Trainer als Web-App fürs iPhone. Statisch, offline-fähig, 
 alles läuft im Browser, der Lernfortschritt bleibt auf dem Gerät. Wer mehrere Geräte nutzt,
 kann ihn über ein privates Gist im eigenen GitHub-Konto abgleichen (siehe *Geräte abgleichen*).
 
-**4.762 Karten** in neun Themen, aufgebaut in drei Stufen: Basis (Schulwissen Klasse 5–8),
+**4.872 Karten** in neun Themen, aufgebaut in drei Stufen: Basis (Schulwissen Klasse 5–8),
 Solide (gute Allgemeinbildung), Profi (das, was Quizduelle entscheidet).
 Schwerpunkte liegen auf **Sport** (787 Karten: Trainingslehre, Anatomie, Bewegungslehre,
 Sportmedizin, Sportdidaktik, Sportpsychologie, Sprint, Fußball, Krafttraining) und **Mathematik** (471 Karten: Grundlagen,
@@ -34,12 +34,16 @@ Vitamine und ihre Mangelkrankheiten, Mineralstoffe, Fettsäuren, die DGE-Empfehl
 (höchstens 300 g Fleisch pro Woche, kein Alkohol als unbedenkliche Menge), Etiketten
 (Nutri-Score, Big 7, Verbrauchsdatum, 14 Allergene) und Sporternährung von 90 g Kohlenhydraten
 pro Stunde bis zur Hyponatriämie.
-Unter Sprache & Literatur stehen zwei Teilgebiete für das Handwerkszeug: **Grammatik** (62 Karten
+Unter Sprache & Literatur stehen drei Teilgebiete für das Handwerkszeug: **Grammatik** (62 Karten
 – Wortarten mit Fach- und Schulbegriff wie Präposition = Verhältniswort, Satzglieder, die vier
 Fälle, sechs Zeitformen, Modus und Passiv, Steigerung, Satzarten, Laute und Stilmittel) und
 **Englisch** (72 Karten – unregelmäßige Verben, Simple Past oder Present Perfect, since und for,
 if-Sätze, some/any und much/many, False Friends wie „become“ und „gift“, britisch gegen
-amerikanisch, Redewendungen, ASAP bis RSVP).
+amerikanisch, Redewendungen, ASAP bis RSVP) und **Gutes Deutsch** (110 Karten fürs eigene
+Schreiben und Sprechen – häufige Rechtschreibfehler wie Entgelt, Rhythmus und Reparatur,
+Komma und Grußformel in der E-Mail, Groß und klein bei „heute Abend“ und „des Weiteren“,
+als/wie, Konjunktiv in der indirekten Rede, „dem Kunden“, „gewinkt“, effektiv/effizient,
+Nominalstil, Standardaussprache von „-ig“ und „Chemie“, Ich-Botschaft und Fünfsatz).
 
 Für Quizspiele sind drei Standardkategorien eigens besetzt, die vorher fast leer waren:
 **Mythologie** (32 Karten – von Zeus bis Yggdrasil, samt der Redewendungen wie Achillesferse
@@ -5753,3 +5757,27 @@ einem Fakten- und einem Gegenprüfer. Die Prüfer haben unter anderem korrigiert
 Offen bleibt bewusst „Wie viele Beine hat ein Tausendfüßer mindestens?“: Die Quellen nennen
 je nach Gruppe 8 bis 13 Beinpaare, eine eindeutige Quizantwort gibt es nicht. Stattdessen
 fragen zwei Karten nach den zwei Beinpaaren je Segment und nach dem Rekord von 1.306 Beinen.
+
+### Gutes Deutsch – neues Teilgebiet für Schreiben und Sprechen
+
+110 Karten unter Sprache & Literatur, gedacht fürs eigene Deutsch in Hausarbeit, E-Mail,
+Referat und vor der Klasse: Rechtschreibung und Zeichensetzung, Grammatik im Gebrauch,
+Wortwahl, Stil und Standardaussprache. Drei Autoren haben je einen Block geschrieben, zwei
+Faktenprüfer und ein Gegenprüfer haben alle Karten gelesen, ein Einarbeiter hat die Befunde
+umgesetzt; 7 von 117 Karten flogen dabei als Dubletten zum Bestand oder untereinander raus.
+
+Fast alle Karten laufen mit `mc: true` nur als Auswahlfrage. Der Grund liegt in der
+Bewertung: Sie verzeiht beim Tippen kleine Fehler, und genau die sind hier die Frage –
+„Standart“ gälte als richtig für „Standard“ (0,88), „Entgeld“ für „Entgelt“ (0,86). Die
+Auswahl vergleicht dagegen exakt.
+
+Maßstab ist das amtliche Regelwerk (2024) und der Duden. Was der Duden als Variante zulässt,
+steht nicht als Fehler da: „Pizzas“ und „Pizzen“, „dank“ mit Genitiv oder Dativ, „trotz
+dem Regen“ als regional, [ɪk] in „König“ als süddeutsche Aussprache. Das Teilgebiet steht in
+`LEHRERWISSEN`: Im Tagestraining läuft es voll mit, die Quizrunde als Spieleabend-Simulation
+lässt es aus.
+
+Die Prüfer haben unter anderem korrigiert: „des Weiteren“ stand in der Lücke am Satzanfang,
+„Ingenieur“ wurde mit dem doppeldeutigen „g in Garage“ erklärt, und ein Erklärtext schrieb
+„Füllaute“. Offen für eine zweite Runde: Standard/Standart, Rückgrat, Mine/Miene,
+Kommas bei Infinitivgruppen, E-Mails an Dozierende mit Titel, Denglisch wie „in 2026“.

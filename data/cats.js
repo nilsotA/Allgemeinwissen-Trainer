@@ -26,5 +26,8 @@ export const LEVELS = {
    tragen sa und bleiben so in der Quizrunde. */
 export const LEHRERWISSEN = {
   mat: new Set(['Grundlagen', 'Schulmathe', 'Analysis', 'Stochastik', 'Lineare Algebra', 'Mathedidaktik', 'Verfahren erkennen']),
+  /* Gutes Deutsch ist Sprachtraining fuer Schreiben und Sprechen – „das" oder
+     „dass" fragt am Spieleabend niemand. */
+  spr: new Set(['Gutes Deutsch']),
   spo: new Set(['Sportdidaktik', 'Trainingslehre', 'Bewegungslehre', 'Sportpsychologie', 'Sportmedizin', 'Verfahren erkennen', 'Sprint', 'Krafttraining']),
 };

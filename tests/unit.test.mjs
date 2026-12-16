@@ -746,6 +746,11 @@ test('die Antwort einer Karte aus einem fremden Teilgebiet gilt nicht als richti
     'spo-1oe2w2h|pol-1ttmnd8', 'pol-1ttmnd8|spo-1oe2w2h',   // Streif / Streik
     // Ebenso abwegig: der Songtitel „Satellite“ für den Mond als Satelliten, die Bierblume für Werner Blum
     'nat-120lh9g|kul-jwxhvr', 'mat-1yo2op1|all-1cexriy',
+    // Gutes Deutsch: „das gleiche" ist beim Spiegel ja gleich groß, „Einer" ist das eine
+    // Gegenbeispiel, „Gar keines" die fehlende Endung von „sheep" – inhaltlich richtig. Abwegig
+    // als Eingabe: die Aktie fürs Aktiv und umgekehrt, die Hobbys für Thomas Hobbes
+    'nat-doz9cc|spr-1kt4o2j', 'mat-47qeye|spr-5inmpx', 'spr-1b2pyar|spr-1fsc8jm',
+    'spr-3zqmz6|pol-aoncbv', 'pol-aoncbv|spr-3zqmz6', 'all-1a6dsl2|spr-6wv11c',
     // Ebenso abwegig: Hagel für Hagen von Tronje
     'spr-nvq5zl|all-114pxho',
     // Kohlendioxid und Kohlenstoffdioxid sind dasselbe Gas – die Hefe bildet es
