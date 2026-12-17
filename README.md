@@ -5855,3 +5855,24 @@ Websuche gegen den aktuellen Stand gehalten und dabei auch gefragt, ob jede Kart
   bemerkt. Lehre: Bei Personalien immer auch nach einer späteren Gegenmeldung suchen.
 - DOSB: rund 30 Millionen Mitgliedschaften in etwa 85.000 Vereinen (Stand 2026).
 Alle übrigen Rekorde, Amtsinhaber und Titel wurden bestätigt.
+
+### Zweites Quer-Audit (Dezember 2026)
+
+Das erste Quer-Audit (August 2026) hatte 1.900 Karten gegeneinander gelesen. Inzwischen sind es
+4.962. Neun Prüfer haben je eine Kategorie vollständig gelesen – Frage, Antwort, Erklärung –
+und nach Widersprüchen zwischen Karten, Sachfehlern und Dubletten gesucht; jeder
+Fehlerverdacht musste mit Quelle belegt werden, bei Personalien auch gegen spätere
+Gegenmeldungen. Ergebnis: **kein falscher Antwortwert**, aber elf Erklärtexte korrigiert:
+- Widersprüche: Varusschlacht „im Teutoburger Wald“ gegen „meist bei Kalkriese vermutet“
+  (Erklärungen nennen jetzt Kalkriese); Gregor Samsa erwacht als „Ungeziefer“, nicht
+  ausdrücklich als Käfer; Flow-Kanal einheitlich beschrieben; pädagogische Perspektive B
+  einheitlich „Ausdruck/Gestaltung“.
+- Sachfehler: Die Zwiebel reizt die Augen über Propanthial-S-oxid direkt an den Nervenenden,
+  nicht über Schwefelsäure; die „Höchstnote aller elf Juroren“ für Catan war nicht belegbar;
+  die absolute Mehrheit 1957 hatte die Union aus CDU und CSU, nicht „eine Partei“; dass
+  „Heidi“ schon vor 1974 in 50 Sprachen vorlag, war nicht belegt.
+Rund 500 gemeldete „Dubletten“ sind ganz überwiegend gewollte Umkehrpaare (Begriff ↔
+Definition) oder Erklärtexte, die nach dem Antworten eine Nachbarkarte erwähnen. Echte
+Doppelabfragen desselben Fakts in derselben Richtung – etwa zweimal der größte See der
+Erde – stehen in den Befunddateien und sind ein Fall für eine spätere Bereinigung; falsch
+ist an ihnen nichts.
