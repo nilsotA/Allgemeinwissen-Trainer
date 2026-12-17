@@ -5838,3 +5838,18 @@ solche, die genau einmal vorkommen, während ein Wort im Abstand eines Buchstabe
 im Bestand steht. Alle 398 Kandidaten waren Eigennamen, Fremdwörter oder Duden-Varianten
 („Sueskanal“, „aufwendig“). Die Prüfung findet keine Fehler, die selbst echte Wörter sind
 („das“ statt „dass“) – dafür gibt es keinen Ersatz für Lesen.
+
+### Aktualitätsprüfung zum Jahreswechsel 2026/27
+
+272 Karten enthalten Angaben, die mit der Zeit falsch werden können (Amtsinhaber, Rekorde,
+Titel, Beträge, „Stand …“, „bis heute“). Vier Prüfer haben sie am 17. Dezember 2026 per
+Websuche gegen den aktuellen Stand gehalten und dabei auch gefragt, ob jede Karte am
+1. Januar 2027 noch stimmt. Sechs Erklärtexte wurden angepasst:
+- UN-Generalsekretär: Guterres' Amtszeit endet am 31. Dezember 2026, ein Nachfolger war bis
+  zum 17. Dezember nicht gewählt; die Frage trägt ihren Stand, die Erklärung stimmt ab 2027.
+- Minijob-Grenze: 633 € ab 1. Januar 2027 (Mindestlohn 14,60 €).
+- Ronaldo: Rücktritt aus der Nationalmannschaft im November 2026, 146 Tore in 234
+  Länderspielen sind sein Endstand.
+- Nvidia: Jensen Huang trat im November 2026 als Chef zurück.
+- DOSB: rund 30 Millionen Mitgliedschaften in etwa 85.000 Vereinen (Stand 2026).
+Alle übrigen Rekorde, Amtsinhaber und Titel wurden bestätigt.
