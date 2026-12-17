@@ -5850,6 +5850,8 @@ Websuche gegen den aktuellen Stand gehalten und dabei auch gefragt, ob jede Kart
 - Minijob-Grenze: 633 € ab 1. Januar 2027 (Mindestlohn 14,60 €).
 - Ronaldo: Rücktritt aus der Nationalmannschaft im November 2026, 146 Tore in 234
   Länderspielen sind sein Endstand.
-- Nvidia: Jensen Huang trat im November 2026 als Chef zurück.
+- Nvidia: Jensen Huang trat am 12. November 2026 als Chef zurück und wurde am 23. November
+  wieder eingesetzt. Der Prüfer hatte nur die Rücktrittsmeldung gefunden; der Nutzer hat es
+  bemerkt. Lehre: Bei Personalien immer auch nach einer späteren Gegenmeldung suchen.
 - DOSB: rund 30 Millionen Mitgliedschaften in etwa 85.000 Vereinen (Stand 2026).
 Alle übrigen Rekorde, Amtsinhaber und Titel wurden bestätigt.
