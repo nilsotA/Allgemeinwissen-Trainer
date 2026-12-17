@@ -5862,7 +5862,7 @@ Das erste Quer-Audit (August 2026) hatte 1.900 Karten gegeneinander gelesen. Inz
 4.962. Neun Prüfer haben je eine Kategorie vollständig gelesen – Frage, Antwort, Erklärung –
 und nach Widersprüchen zwischen Karten, Sachfehlern und Dubletten gesucht; jeder
 Fehlerverdacht musste mit Quelle belegt werden, bei Personalien auch gegen spätere
-Gegenmeldungen. Ergebnis: **kein falscher Antwortwert**, aber elf Erklärtexte korrigiert:
+Gegenmeldungen. Ergebnis: **kein falscher Antwortwert**, aber neun Erklärtexte korrigiert:
 - Widersprüche: Varusschlacht „im Teutoburger Wald“ gegen „meist bei Kalkriese vermutet“
   (Erklärungen nennen jetzt Kalkriese); Gregor Samsa erwacht als „Ungeziefer“, nicht
   ausdrücklich als Käfer; Flow-Kanal einheitlich beschrieben; pädagogische Perspektive B
